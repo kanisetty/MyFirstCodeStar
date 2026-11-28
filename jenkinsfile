@@ -9,6 +9,7 @@ pipeline {
                 
                 // 'sh' runs a standard Linux shell command
                 sh 'echo "Hello World from the Linux shell!"'
+                sh 'mvn'
             }
         }
     }
